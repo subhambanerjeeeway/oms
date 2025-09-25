@@ -1,0 +1,38 @@
+.glossymenu, .glossymenu li ul{
+
+margin: 0;
+padding: 0;
+
+
+}
+
+.glossymenu ul li{
+position: relative;
+}
+
+.glossymenu ul>li{
+position: relative;
+}
+
+.glossymenu li ul{ /*SUB MENU STYLE*/
+position: absolute;
+left: 0;
+top: 0;
+display: none;
+}
+
+
+
+/* Holly Hack for IE \*/
+* html .glossymenu li { float: left; height: 1%; }
+* html .glossymenu li a { height: 1%; }
+/* End */
+
+
+
+ul li
+{
+list-style-type: none;
+list-style-image: url(mybullets.gif);
+}
+

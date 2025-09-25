@@ -1,0 +1,23 @@
+<html>
+<head>
+...
+<script type="text/javascript">
+var txt1 = "This is the text of the first tooltip";
+
+function TooltipTxt(n)
+{
+    return "This is the text of the " + n + " tooltip";
+}
+</script>
+</head>
+<body>
+<script type="text/javascript" src="wz_tooltip.js"></script>
+...
+<a href="a.htm" onmouseover="Tip(txt1)" onmouseout="UnTip()">Link 1</a>
+...
+<a href="b.htm" onmouseover="Tip(TooltipTxt('second'))" onmouseout="UnTip()">Link 2</a>
+...
+<a href="c.htm" onmouseover="Tip(TooltipTxt('third'))" onmouseout="UnTip()">Link 3</a>
+...
+</body>
+</html>

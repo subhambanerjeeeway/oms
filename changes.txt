@@ -1,0 +1,32 @@
+https://wagento.atlassian.net/browse/SM-4385
+
+Add index in tables to optimize query length for Material Inventory > Stock Adjustment screen
+ALTER TABLE stock_history_master ADD INDEX idx_material_code (material_code);
+ALTER TABLE stock_history_master ADD INDEX idx_batch_code (batch_code);
+ALTER TABLE stock_history_master ADD INDEX idx_reason_date (reason_date);
+ALTER TABLE stock_history_master ADD INDEX idx_vendor_id (vendor_id);
+ALTER TABLE stock_history_master ADD INDEX idx_stock_history_id (stock_history_id);
+
+
+504 timeout for Material Inventory > Inventory Cost screen
+weeksandleo/src/includes/class/common_class_function.php line return 0 to Line 782;
+function select_result_set changed
+
+
+/home/bhavi/Sites/weeksandleo/src/includes/class/common_class_function.php
+add function select_result_set changed
+From  
+ while($res=mysql_fetch_array($this->USER_ID))
+To
+ while($res=mysql_fetch_array($this->USER_ID,MYSQL_ASSOC))
+
+/home/bhavi/Sites/weeksandleo/src/shipments/stock_adjustment_list.php
+uncomment $stockAdj->historyReason();
+
+/home/bhavi/Sites/weeksandleo/src/includes/class/stock_adjustment.php
+Line 40 
+From
+$this->result_obj = $this->select_result_set("$this->STOCK_HISTORY_REASON as shr ","","Where shr.is_active='Y'","*");
+
+to
+$this->result_obj = $this->select_result_set("$this->STOCK_HISTORY_REASON as shr ","Order By reason_id","Where shr.is_active='Y'","*");

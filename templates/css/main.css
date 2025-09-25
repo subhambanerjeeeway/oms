@@ -1,0 +1,603 @@
+/*Created By Debparna Dutta*/
+UNKNOWN {
+	
+}
+FORM {
+	MARGIN: 0px
+}
+BODY {
+	FONT: 11px Verdana; COLOR: #000; margin:0px;
+}
+TABLE {
+	FONT: 11px Verdana; COLOR: #000
+}
+TD {
+	FONT: 11px Verdana; COLOR: #000;
+}
+TEXTAREA {
+	FONT: 11px Verdana; COLOR: #000
+}
+.textbox_text {
+	BORDER-RIGHT: #999999 1px solid; BORDER-TOP: #999999 1px solid; PADDING-LEFT: 2px; FONT: 11px Verdana; BORDER-LEFT: #999999 1px solid; COLOR: #000; BORDER-BOTTOM: #999999 1px solid; BACKGROUND-COLOR: #ffffff
+}
+.textarea_text {
+	PADDING-LEFT: 2px; FONT: 11px Verdana; BACKGROUND-COLOR: #ffffff
+}
+.selectbox_text_small {
+	BORDER-RIGHT: #999999 1px solid; BORDER-TOP: #999999 1px solid; PADDING-LEFT: 2px; PADDING-BOTTOM: 0px; MARGIN: 0px; FONT: 10px Arial; BORDER-LEFT: #999999 1px solid; COLOR: #000; PADDING-TOP: 0px; BORDER-BOTTOM: #999999 1px solid; BACKGROUND-COLOR: #ffffff
+}
+.textbox_text_small {
+	BORDER-RIGHT: #999999 1px solid; BORDER-TOP: #999999 1px solid; PADDING-LEFT: 2px; PADDING-BOTTOM: 0px; MARGIN: -1px 0px 0px; FONT: 10px Arial; BORDER-LEFT: #999999 1px solid; COLOR: #000; PADDING-TOP: 0px; BORDER-BOTTOM: #999999 1px solid; HEIGHT: 14px; BACKGROUND-COLOR: #ffffff
+}
+.textarea_text_small {
+	PADDING-LEFT: 0px; PADDING-BOTTOM: 0px; MARGIN: 0px; FONT: 10px Arial; COLOR: #000; PADDING-TOP: 0px; /*BORDER: #999999 1px solid;*/ BACKGROUND-COLOR: #ffffff
+}
+.textbox_text_delimited {
+	BORDER-RIGHT: #999999 1px solid; BORDER-TOP: #999999 1px solid; PADDING-LEFT: 2px; FONT: 11px Verdana; BORDER-LEFT: #999999 1px solid; COLOR: #000; BORDER-BOTTOM: #999999 1px solid; BACKGROUND-COLOR: #ffeece
+}
+.textarea_text_delimited {
+	BORDER-RIGHT: #999999 1px solid; BORDER-TOP: #999999 1px solid; PADDING-LEFT: 2px; FONT: 11px Verdana; BORDER-LEFT: #999999 1px solid; COLOR: #000; BORDER-BOTTOM: #999999 1px solid; BACKGROUND-COLOR: #ffeece
+}
+.textbox_number {
+	BORDER-RIGHT: #999999 1px solid; BORDER-TOP: #999999 1px solid; PADDING-LEFT: 2px; FONT: 11px Verdana; BORDER-LEFT: #999999 1px solid; COLOR: #000; BORDER-BOTTOM: #999999 1px solid; BACKGROUND-COLOR: #d1e8ff
+}
+.textbox_class_white_background {
+	BORDER-RIGHT: #FFFFFF 1px solid; BORDER-TOP: #FFFFFF 1px solid; PADDING-LEFT: 2px; FONT: 11px Verdana; BORDER-LEFT: #FFFFFF 1px solid; COLOR: #000; BORDER-BOTTOM: #FFFFFF 1px solid; BACKGROUND-COLOR: #FFFFFF
+}
+.textbox_number_small {
+	BORDER-RIGHT: #999999 1px solid; BORDER-TOP: #999999 1px solid; PADDING-LEFT: 2px; PADDING-BOTTOM: 0px; MARGIN: -1px 0px 0px; FONT: 10px Arial; BORDER-LEFT: #999999 1px solid; COLOR: #000; PADDING-TOP: 0px; BORDER-BOTTOM: #999999 1px solid; HEIGHT: 14px; BACKGROUND-COLOR: #d1e8ff
+}
+.textbox_number_delimited {
+	BORDER-RIGHT: #dfdfdf 1px solid; BORDER-TOP: #dfdfdf 1px solid; PADDING-LEFT: 2px; FONT: 11px Verdana; BORDER-LEFT: #dfdfdf 1px solid; COLOR: #000; BORDER-BOTTOM: #dfdfdf 1px solid; BACKGROUND-COLOR: #dfdfdf; height:19px;
+}
+.textbox_number_delimitedNew {
+	BORDER-RIGHT: #dfdfdf 1px solid; BORDER-TOP: #dfdfdf 1px solid; PADDING-LEFT: 2px; FONT: 11px Verdana; BORDER-LEFT: #dfdfdf 1px solid; COLOR: #000; BORDER-BOTTOM: #dfdfdf 1px solid; BACKGROUND-COLOR: #dfdfdf
+}
+.textarea_number_delimited {
+	background-color:#a8ffa8;
+	font-family:Verdana, Arial, Helvetica, sans-serif;
+	font-size:11px;
+	color:#000000;	
+}
+.textbox_number_delimited_small {
+	BORDER-RIGHT: #999999 1px solid; BORDER-TOP: #999999 1px solid; PADDING-LEFT: 2px; PADDING-BOTTOM: 0px; MARGIN: -1px 0px 0px; FONT: 10px Arial; BORDER-LEFT: #999999 1px solid; COLOR: #000; PADDING-TOP: 0px; BORDER-BOTTOM: #999999 1px solid; HEIGHT: 14px; BACKGROUND-COLOR: #efd9ff
+}
+.textarea_number_delimited_small {
+	BORDER-RIGHT: #999999 1px solid; BORDER-TOP: #999999 1px solid; PADDING-LEFT: 2px; PADDING-BOTTOM: 0px; MARGIN: 0px; FONT: 10px Arial; BORDER-LEFT: #999999 1px solid; COLOR: #000; PADDING-TOP: 0px; BORDER-BOTTOM: #999999 1px solid; BACKGROUND-COLOR: #efd9ff
+}
+.textbox_currency {
+	BORDER-RIGHT: #999999 1px solid; BORDER-TOP: #999999 1px solid; PADDING-LEFT: 2px; FONT: 11px Verdana; BORDER-LEFT: #999999 1px solid; COLOR: #000; BORDER-BOTTOM: #999999 1px solid; BACKGROUND-COLOR: #d6ffd6
+}
+.textbox_currency_small {
+	BORDER-RIGHT: #999999 1px solid; BORDER-TOP: #999999 1px solid; PADDING-LEFT: 2px; PADDING-BOTTOM: 0px; MARGIN: -1px 0px 0px; FONT: 10px Arial; BORDER-LEFT: #999999 1px solid; COLOR: #000; PADDING-TOP: 0px; BORDER-BOTTOM: #999999 1px solid; HEIGHT: 14px; BACKGROUND-COLOR: #d6ffd6
+}
+.textbox_number_delimited_selectbox {
+	BORDER-RIGHT: #9cbfff 1px solid; BORDER-TOP: #9cbfff 1px solid; PADDING-LEFT: 2px; PADDING-BOTTOM: 0px; MARGIN: -1px 0px 0px; FONT: 10px Arial; BORDER-LEFT: #9cbfff 1px solid; COLOR: #000; PADDING-TOP: 0px; BORDER-BOTTOM: #9cbfff 1px solid; HEIGHT: 14px; BACKGROUND-COLOR: #dfefff
+}
+.plusminus {
+	BORDER-RIGHT: #ddcc88 1px solid; BORDER-TOP: #ddcc88 1px solid; PADDING-LEFT: 2px; FONT: 11px Verdana; BORDER-LEFT: #ddcc88 1px solid; COLOR: #000; BORDER-BOTTOM: #ddcc88 1px solid; BACKGROUND-COLOR: #ffffcc; font-weight:bold;
+}
+
+.plusminus_material-inventory {
+	BORDER-RIGHT: #c9c7c8 1px solid; BORDER-TOP: #c9c7c8 1px solid; PADDING-LEFT: 2px; FONT: 11px Verdana; BORDER-LEFT: #c9c7c8 1px solid; COLOR: #000; BORDER-BOTTOM: #c9c7c8 1px solid; BACKGROUND-COLOR: #c9c7c8; font-weight:bold; vertical-align:middle; padding:5px;
+}
+
+
+.plusminus_small {
+	BORDER-RIGHT: #ddcc88 1px solid; BORDER-TOP: #ddcc88 1px solid; PADDING-LEFT: 2px; PADDING-BOTTOM: 0px; MARGIN: -1px 0px 0px; FONT: 10px Arial; BORDER-LEFT: #ddcc88 1px solid; COLOR: #000; PADDING-TOP: 0px; BORDER-BOTTOM: #ddcc88 1px solid; HEIGHT: 14px; BACKGROUND-COLOR: #ffffcc
+}
+INPUT {
+	FONT: 11px Verdana; COLOR: #000
+}
+SELECT {
+	FONT: 11px Verdana; COLOR: #000
+}
+LI {
+	COLOR: #333333; LIST-STYLE-TYPE: square; TEXT-DECORATION: none
+}
+A {
+	COLOR: #0066FF; TEXT-DECORATION: none;
+}
+A:hover {
+	TEXT-DECORATION: underline;
+	color: #000000;
+}
+A.QueryBank {
+	COLOR: #cc6600; TEXT-DECORATION: none
+}
+A.QueryBank:hover {
+	COLOR: #cc6600; TEXT-DECORATION: underline
+}
+A.QueryBank_selected {
+	FONT-WEIGHT: bold; COLOR: #cc6600; BACKGROUND-COLOR: #ffff66
+}
+A.QueryBank_selected:hover {
+	FONT-WEIGHT: bold; COLOR: #cc6600; BACKGROUND-COLOR: #ffff66
+}
+.fieldname_required {
+	FONT-WEIGHT: bold; COLOR: #000000; TEXT-DECORATION: none
+}
+.fieldname_required_right {
+	FONT-WEIGHT: bold; COLOR: #000000; TEXT-ALIGN: right; TEXT-DECORATION: none
+}
+.fieldname_optional {
+	FONT-WEIGHT: normal; COLOR: #333333; TEXT-DECORATION: none
+}
+.fieldname_optional_right {
+	FONT-WEIGHT: normal; COLOR: #333333; WHITE-SPACE: nowrap; TEXT-ALIGN: right; TEXT-DECORATION: none
+}
+P.breakhere {
+	PAGE-BREAK-BEFORE: always
+}
+.ckb {
+	PADDING-RIGHT: 0px; PADDING-LEFT: 0px; PADDING-BOTTOM: 0px; MARGIN: 0px; WIDTH: 15px; PADDING-TOP: 0px; HEIGHT: 15px
+}
+.ckb_all {
+	PADDING-RIGHT: 0px; PADDING-LEFT: 0px; PADDING-BOTTOM: 0px; MARGIN: 0px; WIDTH: 15px; PADDING-TOP: 0px; HEIGHT: 15px; BACKGROUND-COLOR: #bedfff
+}
+.dg_header {
+	FONT: 11px Arial; COLOR: #000; font-weight:bold
+}
+.dg_header_small {
+	FONT: 10px Arial; COLOR: #000
+}
+.dgs {
+	MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px; PADDING-BOTTOM: 0px; FONT: 11px/11px Arial; COLOR: #000; PADDING-TOP: 0px
+}
+.dgs TD {
+	MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px; PADDING-BOTTOM: 0px; FONT: 11px/11px Arial; COLOR: #000; PADDING-TOP: 0px
+}
+.TableEditor_NavMenu {
+	PADDING-RIGHT: 5px; PADDING-LEFT: 5px; PADDING-BOTTOM: 5px; FONT: 13px/26px Verdana; COLOR: #000; PADDING-TOP: 5px
+}
+.headerbar_links {
+	FONT-SIZE: 11px; COLOR: #000000
+}
+A.headerbar_links {
+	FONT-SIZE: 10px; COLOR: #000000
+}
+A.headerbar_links:hover {
+	COLOR: #000000
+}
+.headerbar_soft {
+	FONT-SIZE: 9px; COLOR: #666666
+}
+A.headerbar_soft {
+	FONT-SIZE: 9px; COLOR: #666666
+}
+A.headerbar_soft:hover {
+	COLOR: #666666
+}
+.home_li {
+	LIST-STYLE-IMAGE: url(../templates/admin/dashboard_bullet.gif)
+}
+.home_links {
+	FONT-WEIGHT: bold; FONT-SIZE: 12px; COLOR: #0033cc; FONT-FAMILY: Arial, Helvetica, sans-serif
+}
+A.home_links {
+	FONT-WEIGHT: bold; FONT-SIZE: 12px; COLOR: #0033cc; FONT-FAMILY: Arial, Helvetica, sans-serif
+}
+.txt_under_td {
+	FONT-WEIGHT: bold; FONT-SIZE: 11px; COLOR: #00000; FONT-FAMILY: Arial
+}
+A.SubSubTabs {
+	FONT-WEIGHT: bold; FONT-SIZE: 11px; COLOR: #666666; FONT-FAMILY: Arial
+}
+A.SubSubTabs:hover {
+	FONT-WEIGHT: bold; FONT-SIZE: 11px; COLOR: #666666; FONT-FAMILY: Arial
+}
+A.SubTabs {
+	FONT-WEIGHT: bold; FONT-SIZE: 10px; COLOR: #ffffff; FONT-FAMILY: Arial
+}
+A.SubTabs:hover {
+	FONT-WEIGHT: bold; FONT-SIZE: 10px; COLOR: #ffffff; FONT-FAMILY: Arial
+}
+A.SubTabs_Sel_Orders {
+	PADDING-RIGHT: 5px; PADDING-LEFT: 5px; FONT-WEIGHT: bold; FONT-SIZE: 11px; PADDING-BOTTOM: 1px; COLOR: #000000; PADDING-TOP: 1px; FONT-FAMILY: Arial; BACKGROUND-COLOR: #b9e1ff
+}
+A.SubTabs_Sel_Orders:hover {
+	FONT-WEIGHT: bold; FONT-SIZE: 11px; COLOR: #000000; FONT-FAMILY: Arial
+}
+A.SubTabs_Sel_Reports {
+	PADDING-RIGHT: 5px; PADDING-LEFT: 5px; FONT-WEIGHT: bold; FONT-SIZE: 11px; PADDING-BOTTOM: 1px; COLOR: #000000; PADDING-TOP: 1px; FONT-FAMILY: Arial; BACKGROUND-COLOR: #ffcccc
+}
+A.SubTabs_Sel_Reports:hover {
+	FONT-WEIGHT: bold; FONT-SIZE: 11px; COLOR: #000000; FONT-FAMILY: Arial
+}
+A.SubTabs_Sel_Inventory {
+	PADDING-RIGHT: 5px; PADDING-LEFT: 5px; FONT-WEIGHT: bold; FONT-SIZE: 11px; PADDING-BOTTOM: 1px; COLOR: #000000; PADDING-TOP: 1px; FONT-FAMILY: Arial; BACKGROUND-COLOR: #84ec6b
+}
+A.SubTabs_Sel_Inventory:hover {
+	FONT-WEIGHT: bold; FONT-SIZE: 11px; COLOR: #000000; FONT-FAMILY: Arial
+}
+A.SubTabs_Sel_Marketing {
+	PADDING-RIGHT: 5px; PADDING-LEFT: 5px; FONT-WEIGHT: bold; FONT-SIZE: 11px; PADDING-BOTTOM: 1px; COLOR: #000000; PADDING-TOP: 1px; FONT-FAMILY: Arial; BACKGROUND-COLOR: #ffdea9
+}
+A.SubTabs_Sel_Marketing:hover {
+	FONT-WEIGHT: bold; FONT-SIZE: 11px; COLOR: #000000; FONT-FAMILY: Arial
+}
+A.SubTabs_Sel_Customers {
+	PADDING-RIGHT: 5px; PADDING-LEFT: 5px; FONT-WEIGHT: bold; FONT-SIZE: 11px; PADDING-BOTTOM: 1px; COLOR: #000000; PADDING-TOP: 1px; FONT-FAMILY: Arial; BACKGROUND-COLOR: #f2d6ff
+}
+A.SubTabs_Sel_Customers:hover {
+	FONT-WEIGHT: bold; FONT-SIZE: 11px; COLOR: #000000; FONT-FAMILY: Arial
+}
+A.SubTabs_Sel_Webmaster {
+	PADDING-RIGHT: 5px; PADDING-LEFT: 5px; FONT-WEIGHT: bold; FONT-SIZE: 11px; PADDING-BOTTOM: 1px; COLOR: #000000; PADDING-TOP: 1px; FONT-FAMILY: Arial; BACKGROUND-COLOR: #add2ff
+}
+A.SubTabs_Sel_Webmaster:hover {
+	FONT-WEIGHT: bold; FONT-SIZE: 11px; COLOR: #000000; FONT-FAMILY: Arial
+}
+A.SubTabs_Sel_Settings {
+	PADDING-RIGHT: 5px; PADDING-LEFT: 5px; FONT-WEIGHT: bold; FONT-SIZE: 11px; PADDING-BOTTOM: 1px; COLOR: #000000; PADDING-TOP: 1px; FONT-FAMILY: Arial; BACKGROUND-COLOR: #cccccc
+}
+A.SubTabs_Sel_Settings:hover {
+	FONT-WEIGHT: bold; FONT-SIZE: 11px; COLOR: #000000; FONT-FAMILY: Arial
+}
+
+.txtblue{
+	font-family:Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: normal;
+	color: #21618C;
+	text-decoration:none;
+	}
+	
+	.txtblue:hover{
+	font-family:Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: normal;
+	color: #000000;
+	text-decoration:none;
+	}	
+.footer{
+	font-family:Verdana, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	font-weight: normal;
+	color: #ffffff;
+	text-decoration:none;
+	}
+	
+.xtext{
+color: #FF0000;
+
+}
+.txtBlackbold{
+	font-family:Verdana, Arial, Helvetica, sans-serif;
+	font-weight: bold;
+	font-size: 19px;
+	color: #000000;
+	text-decoration:none;
+	}
+.txtBlackbold_normal{
+	font-family:Verdana, Arial, Helvetica, sans-serif;
+	font-weight: bold;
+	font-size: 12px;
+	color: #000000;
+	text-decoration:none;
+	}
+.txtBlackbold_small{
+	font-family:Verdana, Arial, Helvetica, sans-serif;
+	font-weight: bold;
+	font-size: 9px;
+	color: #000;
+	text-decoration:none;
+	}
+.sub_tab_menu{
+	padding: 0px 0;
+	font: bold 12px Verdana;
+	list-style-type: none;
+	margin-bottom: 0;
+	text-align: left;
+	padding-bottom:0px;
+	color:#FFFFFF /*set to left, center, or right to align the menu as desired*/
+}
+
+.tab_td_bg {
+	BORDER-RIGHT: #aaa9a9 1px solid; BORDER-TOP: #aaa9a9 1px solid; PADDING-LEFT: 2px; FONT: 11px Verdana; BORDER-LEFT: #aaa9a9 1px solid; COLOR: #000; BORDER-BOTTOM: #aaa9a9 1px solid; BACKGROUND-COLOR: #aaa9a9; font-weight:bold;
+}
+
+.style1 {color: #FF0000}
+
+.status_class { color: #385d8c; font-size: 14px; line-height:20px; font-family: Verdana, Arial, Helvetica, sans-serif; font-weight:bold;} 
+
+.style1-table-header1 {
+color: #FFFFFF;
+font-family:Verdana, Arial, Helvetica, sans-serif;
+font-weight:700;
+font-size:12px;
+}
+.style1-table-header2 {
+color: #000000;
+font-family:Verdana, Arial, Helvetica, sans-serif;
+font-weight:700;
+font-size:12px;
+}
+.header_sub_tab_menu{ 
+background-color: #FFFFFF;
+padding:2px 6px 2px 6px;
+font: bold 12px Verdana;
+list-style-type: none;
+text-align: left;
+color: #000000;
+}
+.event_cal_TD{ 
+background-color: #e9e2d0;
+padding: 0px;
+margin-left: 0;
+font: 12px Verdana;
+list-style-type: none;
+margin-bottom: 0;
+text-align: left;
+padding-bottom:0px;
+color: #FF0000;
+}
+.demo_div_layer  {
+color:#000033; 
+background-color:#cccccc; 
+layer-background-color:#cccccc;
+position:absolute; 
+left:700px; 
+width:95%; 
+height:280px;
+ z-index:99;  
+ display: none;
+ }
+ .demo_div_layer1  {
+color:#000033; 
+background-color:#cccccc; 
+layer-background-color:#cccccc;
+position:absolute; 
+left:300px; 
+width:50%; 
+height:280px;
+ z-index:99;  
+ display: none;
+ }
+.white_small_text {
+	FONT: 9px Verdana; 
+	COLOR: #ffffff;
+	font-weight:bold;
+}
+.table_class {
+border: solid; border-left-color:#999999; border-right-color:#999999; border-top-color:#666666; border-bottom-color:#666666;
+	 
+}
+.table_class1 {
+border: solid; border-left-color:#eda261; border-right-color:#eda261; border-top-color:#eda261; border-bottom-color:#eda261; border-top-width:thick;
+	 
+}
+.table_specified_search {
+background-color: #d6e1fd;
+width:100%;
+}
+.hor_line{
+border-top:1px solid #999999;
+}
+div.tile {
+  position: absolute;
+  border: 1px solid black;
+  background: #00CCFF;
+  border:none;
+  height: 16em;
+  overflow: auto;
+}
+
+/* New CSS added by Biswajit - Starts here */
+
+.footer_line {
+background:#FF0000;
+height:2px;
+width:100%;
+}
+.text_start {
+padding-left:25px;
+}
+.table_backgr {
+vertical-align:middle;
+padding-top:5px;
+padding-left:30px;
+height:25px;
+}
+.table_border {
+border:1px solid #009900;
+}
+.td_first {
+background-color:#e2ffe2;
+}
+
+
+
+
+/* New CSS added by Aniruddha - Starts here */
+
+.item_page_serch_bar {
+	background:#D2D6DC;
+	height:35px;
+	vertical-align:middle;
+}
+
+.material_page_search_bar {
+	background:#D2D6DC;
+	height:35px;
+	vertical-align:middle;
+}
+
+.vendor_page_search_bar {
+	background:#D2D6DC;
+	height:35px;
+	vertical-align:middle;
+}
+
+.purchaseorder_page_search_bar {
+	background:#D2D6DC;
+	height:35px;
+	vertical-align:middle;
+}
+.material_receiving_search_bar {
+	background:#D2D6DC;
+	height:35px;
+	vertical-align:middle;
+}
+.buttons {
+	padding:0px 3px;
+	margin-right:4px;
+	margin-left:4px;
+	/*background:#fff;
+	color:#000;
+	height:20px;
+	font-size:13px;
+	font-weight:bold;
+	border:1px solid #000;*/
+}
+
+.txtboxs {
+	/*border:#000 1px solid;
+	background:#FFF;
+	color:#000;
+	font-size:11px;
+	font-family:Verdana, Geneva, sans-serif;
+	height:20px;*/
+	width:320px;
+}
+.headingPage{
+	font-weight: bold;
+	color:#000000;
+	font-family:Verdana;
+	font-size:11px;
+	font-style:normal;
+}
+.cellHead{
+	background:#dfdfdf; 
+	border:none; padding:5px; 
+	font-weight:bold; 
+	color:#000; 
+	font-size:11px;
+}
+/*Added on 09-11-2009*/
+h1.welcome{
+	font-family:Verdana, Geneva, sans-serif;
+	font-size:15px;
+	color:#000;
+	font-weight:bold;
+}
+.leftHead{
+	font-size:16px;
+	padding-left:14px;
+	padding-bottom:14px;
+	font-weight:bold;
+	font-family:Arial, Tahoma, Verdana, "Trebuchet MS";
+	color:#0066ff;
+}
+.leftHeadSub{
+	font-size:14px;
+	padding-left:10px;
+	padding-bottom:14px;
+	font-weight:bold;
+	font-family:Verdana, Geneva, sans-serif;
+}
+#msgHolder{
+	width:100%;
+	margin:14px 0 14px 0px;
+}
+.msgBGNew{	
+	background:#d8dde5;
+	height:40px;
+	border:1px solid #a7b2c3;
+}
+.closX{
+	color:#0066ff;
+	font-weight:bold;
+	cursor:pointer;
+}
+.posLeft{
+	float:left;
+	margin-left:14px;
+}
+.crossHead{
+	background:#aeb2b8;
+}
+.findPad{
+	padding-left:14px;
+}
+.verderHead{
+	font-family:Verdana, Geneva, sans-serif;
+	font-size:15px;
+	font-weight:bold;
+	color:#242930;
+	padding:7px 0;
+}
+.blue{
+	color:#0033cc;
+}
+.simple{
+	font-weight:normal !important;
+}
+.footBoder{
+	border-top:#acacb7 1px dashed;
+}
+.bodLogin{
+	border:1px solid #999999;
+}
+.txtAll{
+	font-family:Verdana, Geneva, sans-serif;
+	font-size:10px;
+	color:#000;
+}
+.errLogin{
+	font-family:Verdana, Geneva, sans-serif;
+	font-size:11px;
+	color:#f00;
+	font-weight:bold;
+}
+.marLeft{
+	margen-left:10px;
+}
+.headNew1{
+	background:#dfdfdf; 
+	border:none; 
+	padding:5px;
+}
+.subBod{
+	border:1px solid #d2d6dc;
+}
+.padLeftCom{
+	padding-left:6px;
+}
+.po_sort_desc{
+	border:1px solid #666; padding:2px; background:#FFF; margin-bottom:5px;
+}
+#errorDisplayT{
+	border:1px solid #FF0000; 
+	font-weight:bold; 
+	padding:10px; 
+	width:auto; 
+	font-size:12px; 
+	color:#000;
+}
+#errorDisplayT td{
+	font-weight:bold;
+}
+/*added by abhi*/
+
+.product-table{ line-height:18px; }
+.product-table tr th{ background-color:#999999; color:#000; font-size:11px; font-weight:bold; text-transform:uppercase; text-align:left; padding:5px 0 5px 14px; }
+.product-table tr td{ padding:5px 0 5px 0px; }
+.product-table tr td table tr td{ padding:0; }
+.product-table tr td label{ /*width:200px; */display:inline-block; }
+.product-table .alter{ background:#eeeeee; }
+.product-table tr td table tr td span{ padding:0;  text-align: right; }
+.product-table tr td:nth-child(3) table { min-width: 150px;}
+.product-table tr td:nth-child(7) table { min-width: 100px;}
+.product-table tr td:nth-child(8) table { min-width: 220px;}
+.alter td label{text-align: right;}
+.clearx{ clear:both; height:0; }
+.describe{ width:95%; height:200px; }
+#product_info{ width:95%; margin:auto; }
+.product-info tr td{ padding:5px 0 5px 14px!important; }
+.errorQuantity{ background-color:#FF0000; }
+.plan-batch-table td{ display: block!important; margin-bottom: 10px; }
+.plan-batch-table td label{ width: 200px; display: block; float: left; }
+
+fieldset{padding:10px;}
+fieldset legend{margin-left:10px;font-size: 12px;font-weight: bold;color:#0066FF;}

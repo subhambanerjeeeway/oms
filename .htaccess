@@ -1,0 +1,11 @@
+php_flag display_startup_errors off
+php_flag display_errors off
+php_flag html_errors off
+
+
+php_value memory_limit 300M
+php_value upload_max_filesize 64M
+php_value post_max_size 80M
+php_value max_execution_time 0
+php_value max_input_time 300
+php_value short_open_tag 1

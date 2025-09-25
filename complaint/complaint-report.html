@@ -1,0 +1,443 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Complaint Report</title>
+<link href="css/main.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td valign="top" align="left" class="leftHead">Product :</td>
+  </tr>
+  <form name="complaint_report" id="complaint_report" method="post">
+  <tr>
+    <td><table width="100%" border="1" cellspacing="0" cellpadding="0" class="product-table">
+        <tr>
+          <th width="50%">A. Complaint Data</th>
+          <th>B. Notification</th>
+        </tr>
+        <tr>
+          <td><label>Complaint Number:</label>
+            <input type="text" name="complaint_number" id="complaint_number" /></td>
+          <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+              <tr>
+                <td><label>Management:</label>
+                  <input type="text" name="management" id="management" /></td>
+                <td><label>Date:</label>
+                  <input type="text" name="management_date" id="management_date" /></td>
+              </tr>
+            </table></td>
+        </tr>
+        <tr class="alter">
+          <td><label>Date Complaint Received:</label>
+            <input type="text" name="date_complaint_received" id="date_complaint_received" /></td>
+          <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+              <tr>
+                <td><label>Quality Control:</label>
+                  <input type="text" name="quality_control" id="quality_control" /></td>
+                <td><label>Date:</label>
+                  <input type="text" name="quality_control_date" id="quality_control_date" /></td>
+              </tr>
+            </table></td>
+        </tr>
+        <tr>
+          <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+              <tr>
+                <td><label>Time Complaint Received:</label>
+                  <input type="text" name="time_complaint_received" id="time_complaint_received" /></td>
+                <td><input type="radio" name="time" value="am" checked="checked" />
+                  AM
+                  <input type="radio" name="time" value="pm" />
+                  PM </td>
+              </tr>
+            </table></td>
+          <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+              <tr>
+                <td><label>Plant Supervisor:</label>
+                  <input type="text" name="plant_supervisor" id="plant_supervisor" /></td>
+                <td><label>Date:</label>
+                  <input type="text" name="plant_supervisor_date" id="plant_supervisor_date" /></td>
+              </tr>
+            </table></td>
+        </tr>
+        <tr class="alter">
+          <td><label>Complaint taken by:</label>
+            <input type="text" name="complaint_taken_by" id="complaint_taken_by" /></td>
+          <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+              <tr>
+                <td><label>Sales Rep:</label>
+                  <input type="text" name="sales_rep" id="sales_rep" /></td>
+                <td><label>Date:</label>
+                  <input type="text" name="sales_rep_date" id="sales_rep_date" /></td>
+              </tr>
+            </table></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="1" cellspacing="0" cellpadding="0" class="product-table">
+        <tr>
+          <th>C. Initial Reporter</th>
+        </tr>
+        <tr>
+          <td><label>Complaint Source:</label>
+            <input type="radio" name="complaint_source" value="w_l_sales_rep" />
+            W&L Sales Rep
+            <input type="radio" name="complaint_source" value="account" checked="checked" />
+            Account
+            <input type="radio" name="complaint_source" value="consumer" />
+            Consumer
+            <input type="radio" name="complaint_source" value="other" />
+            Other(specify):
+            <input type="text" name="complaint_other" id="complaint_other" /></td>
+        </tr>
+        <tr class="alter">
+          <td><label>Complaint Name:</label>
+            <input type="text" id="complaiant_name" name="complaiant_name" /></td>
+        </tr>
+        <tr>
+          <td><label>Account Name:</label>
+            <input type="text" id="account_name" name="account_name" /></td>
+        </tr>
+        <tr class="alter">
+          <td><label>Address:</label>
+            <input type="text" id="initial_address" name="initial_address" /></td>
+        </tr>
+        <tr>
+          <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+              <tr>
+                <td><label>City:</label>
+                  <input type="text" id="initial_city" name="initial_city" /></td>
+                <td><label>State:</label>
+                  <input type="text" id="initial_state" name="initial_state" /></td>
+                <td><label>Zip Code:</label>
+                  <input type="text" id="initial_zip_code" name="initial_zip_code" /></td>
+              </tr>
+            </table></td>
+        </tr>
+        <tr class="alter">
+          <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+              <tr>
+                <td><label>Home Phone:</label>
+                  <input type="text" id="initial_home_phone" name="initial_home_phone" /></td>
+                <td><label>Work Phone:</label>
+                  <input type="text" id="initial_work_phone" name="initial_work_phone" /></td>
+                <td><label>Cell Phone:</label>
+                  <input type="text" id="initial_cell_phone" name="initial_cell_phone" /></td>
+              </tr>
+            </table></td>
+        </tr>
+        <tr>
+          <td><label>Complaint made by:</label>
+            <input type="radio" name="complaint_source" value="telephone" />
+            Telephone
+            <input type="radio" name="complaint_source" value="mail" checked="checked" />
+            Mail
+            <input type="radio" name="complaint_source" value="consumer" />
+            E-Mail
+            <input type="radio" name="complaint_source" value="email" />
+            Other(specify): In person
+            <input type="text" name="complaint_other" id="in_person" /></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="1" cellspacing="0" cellpadding="0" class="product-table">
+        <tr>
+          <th>D. Product Information</th>
+        </tr>
+        <tr>
+          <td><label>Product Name</label>
+            <input type="text" id="product_name" class="product_name" /></td>
+        </tr>
+        <tr class="alter">
+          <td><label>Product Class:</label>
+            <input type="radio" name="product" value="drug" checked="checked" />
+            Drug
+            <input type="radio" name="product" value="cosmetic" />
+            Cosmetic
+            <input type="radio" name="product" value="dietary_supplement" />
+            Dietary Supplement
+            <input type="radio" name="product" value="device" />
+            Device
+            <input type="radio" name="product" value="other" />
+            Other(specify):
+            <input type="text" name="product_other" id="product_other" /></td>
+        </tr>
+        <tr>
+          <td><label>Item No:</label>
+            <input type="text" id="product_item_no" name="product_item_no" /></td>
+        </tr>
+        <tr class="alter">
+          <td><label>Quantity of Contents:</label>
+            <input type="text" id="quantity_contents" name="quantity_contents" /></td>
+        </tr>
+        <tr>
+          <td><label>Batch Code:</label>
+            <input type="text" id="batch_code" name="batch_code" /></td>
+        </tr>
+        <tr class="alter">
+          <td><label>Expiration Date:</label>
+            <input type="text" id="expiration_date" name="expiration_date" /></td>
+        </tr>
+        <tr>
+          <td><label>Manufacturer:</label>
+            <input type="radio" name="manufacturer" value="manu_weeks_leo" checked="checked" />
+            Weeks & Leo Co., Inc.
+            <input type="radio" name="manufacturer" value="cosmetic" />
+            Other (specify):
+            <input type="text" name="manu_other" id="manu_other" /></td>
+        </tr>
+        <tr class="alter">
+          <td><label>Supplier:</label>
+            <input type="text" id="supplier" name="supplier" /></td>
+        </tr>
+        <tr>
+          <td><label>Lot Number:</label>
+            <input type="text" id="lot_number" name="lot_number" /></td>
+        </tr>
+        <tr class="alter">
+          <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+              <tr>
+                <td><label>Date Received:</label>
+                  <input type="text" id="date_received" name="date_received" /></td>
+                <td><label>Date Mfd.:</label>
+                  <input type="text" id="date_mfd" name="date_mfd" /></td>
+                <td><label>Date Filled:</label>
+                  <input type="text" id="date_filled" name="date_filled" /></td>
+              </tr>
+            </table></td>
+        </tr>
+        <tr>
+          <td><label>Active Ingredients and Strength:</label>
+            <span>1</span>
+            <input type="text" id="ingredients_strength_1" name="ingredients_strength_1" />
+            <span>20 mg/5 mL</span> <br>
+            <br>
+            <label>&nbsp;</label>
+            <span>2</span>
+            <input type="text" id="ingredients_strength_2" name="ingredients_strength_2" />
+            <span>20 mg/5 mL</span> <br>
+            <br>
+            <label>&nbsp;</label>
+            <span>3</span>
+            <input type="text" id="ingredients_strength_3" name="ingredients_strength_3" />
+            <span>20 mg/5 mL</span> <br>
+            <br>
+            <label>&nbsp;</label>
+            <span>4</span>
+            <input type="text" id="ingredients_strength_4" name="ingredients_strength_4" />
+            <span>20 mg/5 mL</span> <br>
+            <br>
+            <label>&nbsp;</label>
+            <span>5</span>
+            <input type="text" id="ingredients_strength_5" name="ingredients_strength_5" />
+            <span>20 mg/5 mL</span> <br>
+            <br>
+            <label>&nbsp;</label>
+            <span>6</span>
+            <input type="text" id="ingredients_strength_6" name="ingredients_strength_6" />
+            <span>20 mg/5 mL</span></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="1" cellspacing="0" cellpadding="0" class="product-table">
+        <tr>
+          <th> E. Account Information </th>
+        </tr>
+        <tr>
+          <td><label>Account Name:</label>
+            <input type="text" id="account_name" name="account_name" /></td>
+        </tr>
+        <tr class="alter">
+          <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+              <tr>
+                <td><label>Contact 1:</label>
+                  <input type="text" id="account_ccntact_1" name="account_contact_1" /></td>
+                <td><label>Contact 2</label>
+                  <input type="text" id="account_contact_2" name="account_contact_2" /></td>
+              </tr>
+            </table></td>
+        </tr>
+        <tr>
+          <td><label>Address:</label>
+            <input type="text" id="account_address" name="account_address" /></td>
+        </tr>
+        <tr class="alter">
+          <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+              <tr>
+                <td><label>City:</label>
+                  <input type="text" id="account_city" name="account_city" /></td>
+                <td><label>State:</label>
+                  <input type="text" id="account_state" name="account_state" /></td>
+                <td><label>Zip Code:</label>
+                  <input type="text" id="account_zip_code" name="account_zip_code" /></td>
+              </tr>
+            </table></td>
+        </tr>
+        <tr>
+          <td><label>Telephone Number:</label>
+            <input type="text" id="account_telephone" name="account_telephone" /></td>
+        </tr>
+        <tr class="alter">
+          <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+              <tr>
+                <td width="50%"> Requested product returned to Weeks & Leo:
+                  <input type="radio" name="account_removing_products" value="no" />
+                  No
+                  <input type="radio" name="account_removing_products" value="yes" />
+                  Yes </td>
+                <td><label>Quantity:</label>
+                  <input type="text" id="account_quantity_1" name="account_quantity_1" /></td>
+              </tr>
+            </table></td>
+        </tr>
+        <tr>
+          <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+              <tr>
+                <td><label>Date Received:</label>
+                  <input type="text" id="account_data_received" name="account_data_received" /></td>
+                <td><label>Quantity:</label>
+                  <input type="text" id="account_quantity2" name="account_quantity2" /></td>
+              </tr>
+            </table></td>
+        </tr>
+        <tr class="alter">
+          <td><label>Quantity of product in store:</label>
+            <input type="text" id="account_product_store" name="account_product_store" /></td>
+        </tr>
+        <tr>
+          <td><label>Recommended removing products from shelf:</label>
+            <input type="radio"  name="account_removing products" value="yes" />
+            Yes
+            <input type="radio"  name="account_removing products" value="no" checked="checked" />
+            No </td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0" class="product-table">
+        <tr>
+          <th> F. PROBLEM WITH PRODUCT </th>
+        </tr>
+        <tr>
+          <td><label style="width:100%">Describe (attach additional documentation as necessary):</label>
+            <br />
+            <br />
+            <textarea id="problem_with_product" name="problem_with_product" class="describe"></textarea></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0" class="product-table">
+        <tr>
+          <th> G. ADVERSE EVENT</th>
+        </tr>
+        <tr>
+          <td><label style="width:100%">Describe (attach additional documentation as necessary):</label>
+            <br />
+            <br />
+            <textarea id="adverse_event" name="adverse_event" class="describe"></textarea></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0" class="product-table">
+        <tr>
+          <th>H. INVESTIGATION</th>
+        </tr>
+        <tr>
+          <td><label style="width:100%">Describe (attach additional documentation as necessary):</label>
+            <br />
+            <br />
+            <textarea id="investigation" name="investigation" class="describe"></textarea></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0" class="product-table">
+        <tr>
+          <th>I. RESULTS</th>
+        </tr>
+        <tr>
+          <td><label style="width:100%">Describe (attach additional documentation as necessary):</label>
+            <br />
+            <br />
+            <textarea id="result" name="result" class="describe"></textarea></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+    <td>
+    	<table width="100%" border="0" cellspacing="0" cellpadding="0" class="product-table">
+          <tr>
+            <td width="50%">
+            	<label>Notified Of Results:</label><br />
+				<input type="checkbox" name="notified_results" id="consumer" />Consumer<br />
+                <input type="checkbox" name="notified_results" id="account" />Account<br />
+                <input type="checkbox" name="notified_results" id="sales_rep" />Sales Rep<br />
+                <input type="checkbox" name="notified_results" id="fda" />FDA<br />
+                <input type="checkbox" name="notified_results" id="other" />Other(specify)
+            </td>
+            <td align="left" valign="top">
+            	Method <input type="text" id="method" name="method" /> / Date <input type="text" id="date" name="date" />
+            </td>
+          </tr>
+        </table>
+    </td>
+  </tr>
+  <tr>
+  	<td>&nbsp;</td>
+  </tr>
+  <tr>
+  	<td>
+    	<table width="100%" border="1" cellspacing="0" cellpadding="0" class="product-table">
+        	<tr>
+            	<th colspan="2">J. FINAL REVIEW AND APPROVAL</th>
+            </tr>
+          <tr>
+            <td>
+            	<label>Quality Control:</label>
+                <input type="text" id="quality_control" name="quality_control" />
+            </td>
+            <td>
+            	<label>Date:</label>
+                <input type="text" id="quality_date" name="quality_date" />
+            </td>
+          </tr>
+          <tr class="alter">
+            <td>
+            	<label>Company Officer:</label>
+                <input type="text" id="company_officer" name="company_officer" />
+            </td>
+            <td>
+            	<label>Date:</label>
+                <input type="text" id="company_date" name="company_date" />
+            </td>
+          </tr>
+        </table>
+    </td>	
+  </tr>
+  <tr>
+  	<td>&nbsp;</td>
+  </tr>
+  <tr>
+  	<td align="right">
+    	<input type="button" id="submit" name="submit" value="Submit" />
+    </td>
+  </tr>
+  </form>
+</table>
+</body>
+</html>

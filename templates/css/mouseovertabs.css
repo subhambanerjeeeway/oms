@@ -1,0 +1,333 @@
+/* ######### CSS for top level tabs ######### */
+
+.tabsmenuclass ul{
+overflow: hidden;
+width: auto;
+margin: 0;
+padding: 0;
+list-style-type: none;
+margin-left:0px;
+/*background-color:#cfcfd5;*/
+}
+
+.tabsmenuclass li{
+float: left;
+padding: 0;
+background: #E8E8E8;
+color: black;
+margin-right: 2px;
+text-decoration: none;
+font: bold 13px Arial;
+}
+
+/*.tabsmenuclass a{
+display: block;
+padding: 5px 7px;
+background: #E8E8E8;
+color: black;
+margin-right: 1px;
+text-decoration: none;
+font: bold 13px Arial;
+}
+
+.tabsmenuclass .tabsmenuclass a.selected{
+background: black;
+color: white;
+}*/
+
+/* ######### CSS for sub menu container below ######### */
+
+.tabsmenucontentclass{
+clear: left;
+/*background: #bec1c3;*/
+width: 100%;
+height: 30px;
+}
+
+.tabsmenucontentclass ul{
+margin: 0;
+padding: 0;
+height: 30px;
+list-style-type: none;
+}
+
+.tabsmenucontentclass li{
+float: left;
+/* margin-right: 1em;*/
+font-weight:bold;
+font-size:12px;
+line-height:30px;
+font-family:Verdana, Geneva, sans-serif;
+color:#000;
+}
+.tabsmenucontentclass li a{
+float: left;
+/* margin-right: 1em; */
+text-decoration:none;
+color:#000;
+}
+/*Debparna Dutta*/
+.itemTab{
+/*background-color:#cfcfd5;*/
+background:url(../images/item.gif) no-repeat;
+width:109px; height:41px;
+display:block; line-height:41px;
+color:#000; text-align:center;
+text-decoration:none;
+text-indent:-9999px;
+}
+.itemTab:hover{
+/*background-color:#e4e4e6;*/
+background:url(../images/item_hover.gif) no-repeat;
+width:109px; height:41px;
+display:block; line-height:41px;
+color:#000;
+text-indent:-9999px;
+}
+.itemTabSelected{
+background-color:#e4e4e6;
+background:url(../images/item_hover.gif) no-repeat;
+width:109px; height:41px;
+display:block; line-height:41px;
+color:#000;
+text-indent:-9999px;
+}
+.materialTab{
+/*background-color:#cfcfd5;*/
+background:url(../images/material.gif) no-repeat;
+width:109px; height:41px;
+display:block; line-height:41px;
+color:#000; text-align:center;
+text-decoration:none;
+text-indent:-9999px;
+}
+.materialTab:hover{
+/*background-color:#e4e4e6;*/
+background:url(../images/material_ho.gif) no-repeat;
+width:109px; height:41px;
+display:block; line-height:41px;
+color:#000;
+text-indent:-9999px;
+}
+.materialTabSelected{
+background-color:#e4e4e6;
+background:url(../images/material_ho.gif) no-repeat;
+width:109px; height:41px;
+display:block; line-height:41px;
+color:#000;
+text-indent:-9999px;
+}
+.vendorTab{
+background-color:#cfcfd5;
+/*background:url(../images/material.gif) no-repeat;*/
+width:93px; height:41px;
+display:block; line-height:41px;
+color:#000; text-align:center;
+text-decoration:none;
+}
+.vendorTab:hover{
+background-color:#e4e4e6;
+/*background:url(../images/material-ho.gif) no-repeat;*/
+width:93px; height:41px;
+display:block; line-height:41px;
+color:#000;
+}
+.vendorTabSelected{
+background-color:#e4e4e6;
+/*background:url(../images/material-ho.gif) no-repeat;*/
+width:93px; height:41px;
+display:block; line-height:41px;
+color:#000;
+}
+.purchaseTab{
+/*background-color:#cfcfd5;*/
+background:url(../images/po.gif) no-repeat;
+height:41px;
+width:109px;
+display:block;
+/*padding-right:20px;
+padding-left:2em;*/
+line-height:41px;
+color:#000;
+text-align:center;
+text-decoration:none;
+text-indent:-9999px;
+}
+.purchaseTab:hover{
+/*background-color:#e4e4e6;*/
+background:url(../images/po_hover.gif) no-repeat;
+height:41px;
+display:block; line-height:41px;
+color:#000;
+text-indent:-9999px;
+}
+.purchaseTabSelected{
+/*background-color:#e4e4e6;*/
+background:url(../images/po_hover.gif) no-repeat; height:41px;
+width:109px; 
+display:block; line-height:41px;
+color:#000;
+text-indent:-9999px;
+}
+.materialReceiveTab{
+/*background-color:#cfcfd5;*/
+background:url(../images/mr.gif) no-repeat;
+width:205px; height:41px;
+display:block; line-height:41px;
+color:#000; text-align:center;
+text-decoration:none;
+text-indent:-9999px;
+}
+.materialReceiveTab:hover{
+/*background-color:#e4e4e6;*/
+background:url(../images/mr_hover.gif) no-repeat;
+width:205px; height:41px;
+display:block; line-height:41px;
+color:#000;
+text-indent:-9999px;
+}
+.materialReceiveTabSelected{
+/*background-color:#e4e4e6;*/
+background:url(../images/mr_hover.gif) no-repeat;
+width:205px; height:41px;
+display:block; line-height:41px;
+color:#000;
+text-indent:-9999px;
+}
+.qcTab{
+/*background-color:#cfcfd5;*/
+background:url(../images/qc.gif) no-repeat;
+width:109px; height:41px;
+display:block; line-height:41px;
+color:#000; text-align:center;
+text-decoration:none;
+text-indent:-9999px;
+}
+.qcTab:hover{
+/*background-color:#e4e4e6;*/
+background:url(../images/qc_hover.gif) no-repeat;
+width:109px; height:41px;
+display:block; line-height:41px;
+color:#000;
+text-indent:-9999px;
+}
+.qcTabSelected{
+/*background-color:#e4e4e6;*/
+background:url(../images/qc_hover.gif) no-repeat;
+width:109px; height:41px;
+display:block; line-height:41px;
+color:#000;
+text-indent:-9999px;
+}
+.batchTab{
+background:url(../images/batch.gif) no-repeat;
+width:109px; height:41px;
+display:block; line-height:41px;
+text-indent:-9999px;
+color:#000; text-align:center;
+text-decoration:none;
+}
+.batchTab:hover{
+background:url(../images/batch_hover.gif) no-repeat;
+width:109px; height:41px;
+display:block; line-height:41px;
+color:#000;
+}
+.batchTabSelected{
+background:url(../images/batch_hover.gif) no-repeat;
+width:109px; height:41px;
+text-indent:-9999px;
+display:block; line-height:41px;
+color:#000;
+}
+.adminTab{
+/*background-color:#cfcfd5;*/
+background:url(../images/admin.gif) no-repeat;
+width:109px; height:41px;
+display:block; line-height:41px;
+color:#000; text-align:center;
+text-decoration:none;
+text-indent:-9999px;
+}
+.adminTab:hover{
+/*background-color:#e4e4e6;*/
+background:url(../images/admin_hover.gif) no-repeat;
+width:109px; height:41px;
+display:block; line-height:41px;
+color:#000;
+text-indent:-9999px;
+}
+.adminTabSelected{
+/*background-color:#e4e4e6;*/
+background:url(../images/admin_hover.gif) no-repeat;
+width:109px; height:41px;
+display:block; line-height:41px;
+color:#000;
+text-indent:-9999px;
+}
+.complaintTab{
+	width:109px;
+	height:41px;
+	display:block;
+	line-height:41px;
+	background:url(../images/Complaint.gif) no-repeat;
+	color:#000;
+	text-indent:-9999px;
+}
+.complaintTab:hover ,.complaintTabSelected{
+	background:url(../images/Complaint_hover.gif) no-repeat;
+	width:109px; height:41px;
+	display:block; line-height:41px;
+	color:#000;
+	text-indent:-9999px;
+}
+.reportsTab{
+	width:109px;
+	height:41px;
+	display:block;
+	line-height:41px;
+	background:url(../images/reports-n.gif) no-repeat;
+	color:#000;
+	text-indent:-9999px;
+}
+.reportsTab:hover ,.reportsTabSelected{
+	background:url(../images/reports-h.gif) no-repeat;
+	width:109px; height:41px;
+	display:block; line-height:41px;
+	color:#000;
+	text-indent:-9999px;
+}
+.logoutTab{
+background-color:#cfcfd5;
+/*background:url(../images/item.gif) no-repeat;*/
+width:93px; height:41px;
+display:block; line-height:41px;
+color:#000; text-align:center;
+text-decoration:none;
+}
+.logoutTab:hover{
+background-color:#e4e4e6;
+/*background:url(../images/logout-ho.gif) no-repeat;*/
+width:93px; height:41px;
+display:block; line-height:41px;
+color:#000;
+}
+.simple{color:#fff !important;}
+.simple-select{color:#000 !important; background:#d6fdd6; padding:0 20px; font-weight:bold;}
+
+.unitTab{
+	width:109px;
+	height:41px;
+	display:block;
+	line-height:41px;
+	background:url(../images/unit.gif) no-repeat;
+	color:#000;
+	text-indent:-9999px;
+}
+.unitTab:hover ,.unitTabSelected{
+	background:url(../images/unit_hover.gif) no-repeat;
+	width:109px; height:41px;
+	display:block; line-height:41px;
+	color:#000;
+	text-indent:-9999px;
+}

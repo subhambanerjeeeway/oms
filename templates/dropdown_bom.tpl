@@ -1,0 +1,2 @@
+{if $return && $return eq "yes"}'{/if}<select name="{$name}" id="{$name}" {if $id}id="{$id}"{/if} {if $class}class="{$class}"{/if}  {if $extra} {$extra} {/if} ><option value="0">--Select--</option>{foreach from=$var item=v}{if $v.id gt 0}{if $cat_id eq $v.material_category_id}<option value="{$v.id}"  {if $index && $v.id eq $index} selected="selected"{/if}>{if $return && $return eq "yes"}{$v.$field|replace:"'":"\'"}{else}{$v.$field}{/if}</option>{/if}{/if}{/foreach}</select>{if $return && $return eq "yes"}';{/if}
+

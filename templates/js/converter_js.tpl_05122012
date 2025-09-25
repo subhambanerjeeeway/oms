@@ -1,0 +1,158 @@
+{literal}
+<script language="JavaScript">
+var blankOption = '- - - - - - - - - - - - - - - - - - - - - - - - - - - - - -';
+var selectedConversionType = '';
+var converterTypes = new Object();
+
+
+converterTypes['Length'] = new Array();
+converterTypes['Length']['centimeter'] = '100';
+converterTypes['Length']['feet'] = '3.28083989501312';
+converterTypes['Length']['millimeter'] = '1000';
+converterTypes['Length']['inch'] = '39.3700787402';
+converterTypes['Length']['km'] = '0.001';
+converterTypes['Length']['meter'] = '1';
+converterTypes['Length']['yard'] = '1.0936132983377';
+
+/*
+converterTypes['Length']['centimeter'] = '0.01';
+converterTypes['Length']['feet'] = '0.3048';
+converterTypes['Length']['millimeter'] = '0.001';
+converterTypes['Length']['inch'] = '0.03';
+converterTypes['Length']['km'] = '1000';
+converterTypes['Length']['meter'] = '1';
+converterTypes['Length']['yard'] = '0.9144';
+*/
+
+
+/*
+$converterTypes['Length']['centimeter'] = 100;
+$converterTypes['Length']['feet'] = 3.28083989501312;
+$converterTypes['Length']['millimeter'] = 1000;
+$converterTypes['Length']['inch'] = 39.3700787402;
+$converterTypes['Length']['km'] = 0.001;
+$converterTypes['Length']['meter'] = 1;
+$converterTypes['Length']['yard'] = 1.0936132983377;
+*/
+
+
+converterTypes['Volume'] = new Array();
+converterTypes['Volume']['gallon'] = '0.26420';//'0.2641720524';//'0.219968764';
+converterTypes['Volume']['liter'] = '1';
+converterTypes['Volume']['ml'] = '1000';
+converterTypes['Volume']['ml (cc)'] = '1000';
+converterTypes['Volume']['fl oz'] = '33.8140227018';
+converterTypes['Volume']['liquid quart'] = '1.05668820943259';
+converterTypes['Volume']['liquid pint'] = '2.11337641886518';
+/*
+converterTypes['Volume']['gallon'] = '3785.41178';
+converterTypes['Volume']['liter'] = '1000';
+converterTypes['Volume']['ml'] = '1';
+converterTypes['Volume']['ml (cc)'] = '1';
+converterTypes['Volume']['fl oz'] = '29.5735296';
+converterTypes['Volume']['liquid quart'] = '946.35';
+converterTypes['Volume']['liquid pint'] = '473.18';
+*/
+
+
+converterTypes['Weight'] = new Array();
+converterTypes['Weight']['gram'] = '1000';
+converterTypes['Weight']['kg'] = '1';
+converterTypes['Weight']['lb'] = '2.20462262184877';
+converterTypes['Weight']['oz'] = '35.2739619495804';
+converterTypes['Weight']['mg'] = '1000000';
+
+/*
+converterTypes['Weight']['gram'] = '1';
+converterTypes['Weight']['kg'] = '1000';
+converterTypes['Weight']['lb'] = '453.6';
+converterTypes['Weight']['oz'] = '28.35';
+converterTypes['Weight']['mg'] = '0.001';
+*/
+
+
+/*
+$converterTypes['Weight']['gram'] = 1000;
+$converterTypes['Weight']['kg'] = 1;
+$converterTypes['Weight']['lb'] = 2.20462262184877;
+$converterTypes['Weight']['oz'] = 35.2739619495804;
+$converterTypes['Weight']['mg'] = 1000000;
+*/
+
+
+converterTypes['Unit'] = new Array();
+converterTypes['Unit']['unit'] = '1';
+converterTypes['Unit']['dozen'] = '12';
+converterTypes['Unit']['hundred'] = '100';
+converterTypes['Unit']['thousand'] = '1000';
+converterTypes['Unit']['I'] = '1';
+
+
+function isNumeric(value) {
+  if (value == null || !value.toString().match(/^[-]?\d*\.?\d*$/)) return false;
+  return true;
+}
+
+function convertInputValue(inputVal,unitFrom,fromType,unitTo,toType,specific_gravity) 
+{ 
+	var tempInputValue = inputVal;
+	selectedConversionType=toType;
+
+	if (!isNumeric(tempInputValue) || tempInputValue == "") 
+	{
+	  alert('Please enter numeric value to perform unit conversion.');
+	  if(document.converterForm){
+	    document.converterForm.convertInput.focus();
+	    document.converterForm.convertInput.select();
+	  }
+	  return false;
+	}
+	else 
+	{
+		tempInputValue = parseFloat(tempInputValue);//alert (fromType + "---" + unitFrom);
+		var tempConvertFrom =converterTypes[fromType][unitFrom];
+		var tempConvertTo =  converterTypes[toType][unitTo];
+		if (tempConvertFrom != '' && tempConvertTo != '') 
+		{
+			if(fromType == toType)
+			{
+				tempConvertFrom = parseFloat(eval(tempConvertFrom));
+				tempConvertTo = parseFloat(eval(tempConvertTo));
+				var tempOutputValue = tempInputValue * tempConvertTo / tempConvertFrom; 
+			}
+			else if((fromType=="Volume" && toType=="Weight") || (fromType=="Weight" && toType=="Volume"))
+			{
+				
+				if(fromType=="Volume" && toType=="Weight")
+				{
+					tempInputValue=convertInputValue(tempInputValue,unitFrom,"Volume","liter","Volume",1);
+					tempOutputValue = tempInputValue * specific_gravity;
+					tempOutputValue=convertInputValue(tempOutputValue,"kg","Weight",unitTo,"Weight",1);
+				}
+				else if(fromType=="Weight" && toType=="Volume")
+				{
+					tempInputValue=convertInputValue(tempInputValue,unitFrom,"Weight","kg","Weight",1);
+					
+					tempOutputValue = tempInputValue / specific_gravity;
+					tempOutputValue=convertInputValue(tempOutputValue,"liter","Volume",unitTo,"Volume",1);		
+				}
+			}
+			else
+			{
+				if(fromType=="Weight" && toType=="Length")
+				{
+				    var tempOutputValue = Number(Number(tempInputValue)/Number(specific_gravity));
+				} else if(fromType=="Length" && toType=="Weight"){
+				    var tempOutputValue = Number(Number(tempInputValue)*Number(specific_gravity));
+				}
+			}
+			//return (tempOutputValue*specific_gravity);
+			return tempOutputValue;
+		}
+	}
+}
+
+
+</script>
+
+{/literal}
